@@ -1,0 +1,93 @@
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --success-color: #198754;
+    --error-color: #dc3545;
+}
+
+/* Dashboard Styles */
+.dashboard-container {
+    min-height: 100vh;
+}
+
+.sidebar {
+    background-color: #343a40;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.sidebar:hover {
+    margin-left: -20px;
+}
+
+/* Login/Register Styles */
+.login-container, .register-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #6e8efb, #a6c0fe);
+}
+
+.login-card, .register-card {
+    max-width: 500px;
+    padding: 2rem;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.login-card:hover, .register-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Form Styling */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+input[type="email"],
+input[type="password"] {
+    padding: 0.75rem;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(13,110,253,0.25);
+}
+
+/* Password Toggle */
+#togglePassword, #toggleConfirmPassword {
+    cursor: pointer;
+    color: #6c757d;
+    transition: color 0.3s ease;
+}
+
+#togglePassword:hover,
+#toggleConfirmPassword:hover {
+    color: var(--primary-color);
+}
+
+/* Alert Styling */
+.alert {
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+    
+    .content {
+        padding-left: 1rem;
+    }
+}
